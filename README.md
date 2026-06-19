@@ -1,4 +1,5 @@
 # AI Automation Specialist
+Hi, I'm Lada 👋
 I design and build business process automation solutions using n8n, Make, Zapier, AI models, and custom integrations.
 
 ## Core Expertise
